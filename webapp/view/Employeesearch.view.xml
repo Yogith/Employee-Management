@@ -1,0 +1,81 @@
+<mvc:View xmlns:core="sap.ui.core" controllerName="employeesearch.controller.Employeesearch"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns:m="sap.m"
+    xmlns:f="sap.f"
+    xmlns:fb="sap.ui.comp.filterbar">
+    <f:DynamicPage>
+        <f:header >
+            <f:DynamicPageHeader>
+                <m:Title text="Employee Data"></m:Title>
+                <m:ToolbarSpacer ></m:ToolbarSpacer>
+                <!-- <m:Text id="resultCount" text="showing 0 of 0 Employees"></m:Text> -->
+                <f:content>
+                    <fb:FilterBar useToolbar="false" filterChange=".onFilterChange" persistencyKey="employee" search="onSearchs" showGoOnFB="true" filterBarExpanded="false" showClearOnFB="true" showFilterConfiguration="false" clear=".onClearPress">
+                        <fb:filterGroupItems >
+                            <fb:FilterGroupItem groupName="group1" name="searchname" visibleInFilterBar="true">
+                                <fb:control>
+                                    <m:SearchField width="15%" liveChange=".onSearch" placeholder="Search"></m:SearchField>
+                                </fb:control>
+                            </fb:FilterGroupItem>
+                            <fb:FilterGroupItem groupName="group2" name="comboBox1" visibleInFilterBar="true">
+                                <fb:control>
+                                    <m:MultiComboBox width="23.5%" placeholder="Select Department" id="onDepart" items="{dataModel>/Departments}">
+                                        <core:Item key="{dataModel>name}" text="{dataModel>name}"></core:Item>
+                                    </m:MultiComboBox>
+                                </fb:control>
+                            </fb:FilterGroupItem>
+                            <fb:FilterGroupItem groupName="group3" name="comboBox2" visibleInFilterBar="true">
+                                <fb:control>
+                                    <m:MultiComboBox width="23.5%" placeholder="Select Location" id="onLocation" items="{dataModel>/Locations}">
+                                        <core:Item key="{dataModel>name}" text="{dataModel>name}"></core:Item>
+                                    </m:MultiComboBox>
+                                </fb:control>
+                            </fb:FilterGroupItem>
+                        </fb:filterGroupItems>
+                    </fb:FilterBar>
+                </f:content>
+            </f:DynamicPageHeader>
+        </f:header >
+        <f:content>
+            <m:Table id="employyedatas" items="{dataModel>/employyedata}">
+                <m:headerToolbar>
+                    <m:Toolbar>
+                        <m:Title text="Employee Details" level="H2" />
+                    </m:Toolbar>
+                </m:headerToolbar>
+                <m:columns>
+                    <m:Column>
+                        <m:Text text="Name" />
+                    </m:Column>
+                    <m:Column>
+                        <m:Text text="Department" />
+                    </m:Column>
+                    <m:Column>
+                        <m:Text text="Position" />
+                    </m:Column>
+                    <m:Column>
+                        <m:Text text="Experience" />
+                    </m:Column>
+                    <m:Column>
+                        <m:Text text="Location" />
+                    </m:Column>
+                    <m:Column>
+                        <m:Text text="Status" />
+                    </m:Column>
+                </m:columns>
+                <m:items>
+                    <m:ColumnListItem>
+                        <m:cells>
+                            <m:Text text="{dataModel>name}" />
+                            <m:Text text="{dataModel>department}" />
+                            <m:Text text="{dataModel>position}" />
+                            <m:Text text="{dataModel>experience}" />
+                            <m:Text text="{dataModel>location}" />
+                            <m:Text text="{dataModel>status}" />
+                        </m:cells>
+                    </m:ColumnListItem>
+                </m:items>
+            </m:Table>
+        </f:content>
+    </f:DynamicPage>
+</mvc:View>

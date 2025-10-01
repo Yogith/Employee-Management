@@ -1,0 +1,204 @@
+{
+  "key": "EmployeeDetails",
+  "employyedata": [
+    {
+      "name": "John Smith",
+      "department": "Finance",
+      "position": "Accountant",
+      "experience": 5,
+      "location": "New York",
+      "status": "Active"
+    },
+    {
+      "name": "Priya Sharma",
+      "department": "HR",
+      "position": "HR Manager",
+      "experience": 8,
+      "location": "London",
+      "status": "On Leave"
+    },
+    {
+      "name": "Michael Brown",
+      "department": "IT",
+      "position": "Software Engineer",
+      "experience": 3,
+      "location": "Berlin",
+      "status": "Active"
+    },
+    {
+      "name": "Sophia Davis",
+      "department": "Sales",
+      "position": "Sales Executive",
+      "experience": 6,
+      "location": "Tokyo",
+      "status": "Active"
+    },
+    {
+      "name": "Arjun Patel",
+      "department": "Finance",
+      "position": "Financial Analyst",
+      "experience": 4,
+      "location": "New York",
+      "status": "On Leave"
+    },
+    {
+      "name": "Emily Johnson",
+      "department": "HR",
+      "position": "Recruiter",
+      "experience": 7,
+      "location": "London",
+      "status": "Active"
+    },
+    {
+      "name": "Carlos Martinez",
+      "department": "IT",
+      "position": "System Administrator",
+      "experience": 2,
+      "location": "Berlin",
+      "status": "Active"
+    },
+    {
+      "name": "Aditi Verma",
+      "department": "Sales",
+      "position": "Sales Coordinator",
+      "experience": 4,
+      "location": "Tokyo",
+      "status": "Active"
+    },
+    {
+      "name": "David Wilson",
+      "department": "Finance",
+      "position": "Auditor",
+      "experience": 9,
+      "location": "New York",
+      "status": "On Leave"
+    },
+    {
+      "name": "Meera Krishnan",
+      "department": "HR",
+      "position": "HR Assistant",
+      "experience": 3,
+      "location": "London",
+      "status": "Active"
+    },
+    {
+      "name": "James Anderson",
+      "department": "IT",
+      "position": "UI5 Developer",
+      "experience": 6,
+      "location": "Berlin",
+      "status": "Active"
+    },
+    {
+      "name": "Neha Gupta",
+      "department": "Sales",
+      "position": "Marketing Specialist",
+      "experience": 2,
+      "location": "Tokyo",
+      "status": "On Leave"
+    },
+    {
+      "name": "Robert King",
+      "department": "Finance",
+      "position": "Investment Analyst",
+      "experience": 10,
+      "location": "New York",
+      "status": "Active"
+    },
+    {
+      "name": "Lakshmi Iyer",
+      "department": "HR",
+      "position": "Talent Acquisition",
+      "experience": 12,
+      "location": "London",
+      "status": "Active"
+    },
+    {
+      "name": "William Scott",
+      "department": "IT",
+      "position": "Network Engineer",
+      "experience": 8,
+      "location": "Berlin",
+      "status": "On Leave"
+    },
+    {
+      "name": "Ravi Kumar",
+      "department": "Sales",
+      "position": "Regional Sales Manager",
+      "experience": 5,
+      "location": "Tokyo",
+      "status": "Active"
+    },
+    {
+      "name": "Olivia Taylor",
+      "department": "Finance",
+      "position": "Financial Consultant",
+      "experience": 3,
+      "location": "Tokyo",
+      "status": "Active"
+    },
+    {
+      "name": "Ananya Singh",
+      "department": "HR",
+      "position": "HR Specialist",
+      "experience": 4,
+      "location": "London",
+      "status": "On Leave"
+    },
+    {
+      "name": "Daniel Lee",
+      "department": "IT",
+      "position": "Backend Developer",
+      "experience": 6,
+      "location": "Berlin",
+      "status": "Active"
+    },
+    {
+      "name": "Harsh Mehta",
+      "department": "Sales",
+      "position": "Sales Analyst",
+      "experience": 5,
+      "location": "Tokyo",
+      "status": "Active"
+    }
+  ],
+  
+  "Departments": [
+    {
+      "id": "IT",
+      "name": "IT"
+    },
+    {
+      "id": "HR",
+      "name": "HR"
+    },
+    {
+      "id": "Finance",
+      "name": "Finance"
+    },
+    {
+      "id": "Sales",
+      "name": "Sales"
+    }
+  ],
+  "Locations":[
+    {
+      "id":"newyork",
+      "name":"New York"
+    },
+    {
+      "id":"london",
+      "name":"London"
+    },
+    {
+      "id":"berlin",
+      "name":"Berlin"
+    },
+    {
+      "id":"tokyoo",
+      "name":"Tokyo"
+    }
+  ]
+}
+
+
