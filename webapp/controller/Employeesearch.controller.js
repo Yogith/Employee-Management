@@ -57,6 +57,12 @@ sap.ui.define([
             const oBinding = oList.getBinding("items");
             oBinding.filter(oFinalFilter ? [oFinalFilter] : []);
 
+            oBinding.attachEventOnce("change", () => {
+                let iFiltered = oBinding.getCurrentContexts().length;
+                let iAll = oBinding.getModel().getProperty("/employyedata").length;
+                this.byId("resultCount").setText(`Showing ${iFiltered} of ${iAll} employees`);
+            });
+
         },
         onClearPress() {
             this.byId("onDepart").setSelectedKeys([]);

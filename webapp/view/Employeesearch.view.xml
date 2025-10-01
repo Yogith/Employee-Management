@@ -6,9 +6,9 @@
     <f:DynamicPage>
         <f:header >
             <f:DynamicPageHeader>
-                <m:Title text="Employee Data"></m:Title>
+                <m:Title text="Employee Data" level="H2"></m:Title>
                 <m:ToolbarSpacer ></m:ToolbarSpacer>
-                <!-- <m:Text id="resultCount" text="showing 0 of 0 Employees"></m:Text> -->
+                <m:Title id="resultCount" text="Showing 0 of 0 employees" />
                 <f:content>
                     <fb:FilterBar useToolbar="false" filterChange=".onFilterChange" persistencyKey="employee" search="onSearchs" showGoOnFB="true" filterBarExpanded="false" showClearOnFB="true" showFilterConfiguration="false" clear=".onClearPress">
                         <fb:filterGroupItems >
