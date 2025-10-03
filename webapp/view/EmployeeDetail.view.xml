@@ -1,0 +1,78 @@
+<mvc:View
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m"
+    xmlns:uxap="sap.uxap"
+    xmlns:viz="sap.viz.ui5.controls"
+    xmlns:viz.data="sap.viz.ui5.data"
+    xmlns:viz.feeds="sap.viz.ui5.controls.common.feeds"
+    xmlns:mc="sap.suite.ui.microchart"
+    controllerName="employeesearch.controller.EmployeeDetail">
+
+    <uxap:ObjectPageLayout>
+
+        <uxap:headerTitle>
+            <uxap:ObjectPageDynamicHeaderTitle>
+                <uxap:expandedHeading>
+                    <Title text="Employee Performance" />
+                </uxap:expandedHeading>
+                <uxap:actions>
+                    <Button press=".onOpenDialog" icon="sap-icon://full-screen"/>
+                    <Button press=".onExitPress" icon="sap-icon://decline"/>
+                </uxap:actions>
+            </uxap:ObjectPageDynamicHeaderTitle>
+        </uxap:headerTitle>
+
+       
+        <uxap:sections>
+
+           
+            <uxap:ObjectPageSection title="General Information">
+                <uxap:subSections>
+                    <uxap:ObjectPageSubSection>
+                        <HBox>
+                            <VBox class="sapUiSmallMargin">
+                                <Title text="General Information" level="H2"/>
+                                <Text text="Name: {dataModel>/SelectedEmployee/name}"></Text>
+                                <Text text="Department : {dataModel>/SelectedEmployee/department}"/>
+                                <Text text="Position : {dataModel>/SelectedEmployee/position}"/>
+                                <Text text="Experience : {dataModel>/SelectedEmployee/experience}"/>
+                                <Text text="Location : {dataModel>/SelectedEmployee/location}"/>
+                                <Text text="Status : {dataModel>/SelectedEmployee/status}"/>
+                            </VBox>
+                        </HBox>
+                    </uxap:ObjectPageSubSection>
+                </uxap:subSections>
+            </uxap:ObjectPageSection>
+
+            
+            <uxap:ObjectPageSection title="Performance Metrics">
+                <uxap:subSections>
+                    <uxap:ObjectPageSubSection>
+                        <VBox class="sapUiSmallMargin">
+                            <Title text="Performance Metrics" level="H3"/>
+                            <Title text="Monthly Rating: {dataModel>/SelectedEmployee/monthlyRating}"/>
+                            <HBox>
+                                <GenericTile header="Projects Completed">
+                                    <TileContent>
+                                        <NumericContent value="{dataModel>/SelectedEmployee/projectsCompleted}"/>
+                                    </TileContent>
+                                </GenericTile>
+                                <GenericTile header="Tasks Completed">
+                                    <TileContent>
+                                        <NumericContent value="{dataModel>/SelectedEmployee/tasksCompleted}"/>
+                                    </TileContent>
+                                </GenericTile>
+                                <GenericTile header="Attendance (%)">
+                                    <TileContent>
+                                        <NumericContent value="{dataModel>/SelectedEmployee/attendance}"/>
+                                    </TileContent>
+                                </GenericTile>
+                            </HBox>
+                        </VBox>
+                    </uxap:ObjectPageSubSection>
+                </uxap:subSections>
+            </uxap:ObjectPageSection>
+
+        </uxap:sections>
+    </uxap:ObjectPageLayout>
+</mvc:View>

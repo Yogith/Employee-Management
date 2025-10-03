@@ -38,6 +38,7 @@
       "minUI5Version": "1.140.0",
       "libs": {
         "sap.m": {},
+        "sap.f": {},
         "sap.ui.core": {}
       }
     },
@@ -83,14 +84,28 @@
           "target": [
             "TargetEmployeesearch"
           ]
+        },
+        {
+          "name": "EmployeeDetail",
+          "pattern": "EmployeeDetail",
+          "target":[
+            "TargetEmployeeDetail"
+          ]
         }
       ],
       "targets": {
         "TargetEmployeesearch": {
           "id": "Employeesearch",
-          "name": "Employeesearch"
+          "name": "Employeesearch",
+          "controlAggregation": "beginColumnPages"
+        },
+        "TargetEmployeeDetail":{
+          "id":"EmployeeDetail",
+          "name":"EmployeeDetail",
+          "controlAggregation": "midColumnPages"
         }
       }
+     
     },
     "rootView": {
       "viewName": "employeesearch.view.App",

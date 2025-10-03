@@ -1,8 +1,9 @@
 sap.ui.define([
     "sap/ui/core/mvc/Controller",
     "sap/ui/model/Filter",
-    "sap/ui/model/FilterOperator"
-], (Controller, Filter, FilterOperator) => {
+    "sap/ui/model/FilterOperator",
+    "sap/f/library"
+], (Controller, Filter, FilterOperator, fioriLibrary) => {
     "use strict";
 
     return Controller.extend("employeesearch.controller.Employeesearch", {
@@ -72,6 +73,21 @@ sap.ui.define([
             const oList = this.byId("employyedatas");
             const oBinding = oList.getBinding("items");
             oBinding.filter([]);
+        },
+        onSelectEmployee: function (oEvent) {
+            var oSelectedItem = oEvent.getParameter("listItem");
+            var oContext = oSelectedItem.getBindingContext("dataModel");
+            var oEmployee = oContext.getObject();
+            var oModel = this.getView().getModel("dataModel");
+            oModel.setProperty("/SelectedEmployee", oEmployee);
+            var oRouter = sap.ui.core.UIComponent.getRouterFor(this);
+            oRouter.navTo("EmployeeDetail");
+
+
+            var oFCL = this.oView.getParent().getParent();
+            oFCL.setLayout(fioriLibrary.LayoutType.TwoColumnsMidExpanded);
+
+
         }
 
     });

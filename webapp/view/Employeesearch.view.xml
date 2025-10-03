@@ -37,7 +37,7 @@
             </f:DynamicPageHeader>
         </f:header >
         <f:content>
-            <m:Table id="employyedatas" items="{dataModel>/employyedata}">
+            <m:Table id="employyedatas" items="{dataModel>/employyedata}" itemPress=".onSelectEmployee" >
                 <m:headerToolbar>
                     <m:Toolbar>
                         <m:Title text="Employee Details" level="H2" />
@@ -62,9 +62,33 @@
                     <m:Column>
                         <m:Text text="Status" />
                     </m:Column>
+                    <m:Column >
+                        <m:Text text="Monthly Rating"></m:Text>
+                    </m:Column>
+                    <m:Column >
+                        <m:Text text="Projects Completed"></m:Text>
+                    </m:Column>
+                    <m:Column >
+                        <m:Text text="tasksCompleted"></m:Text>
+                    </m:Column>
+                    <m:Column >
+                        <m:Text text="Attendance (%)"></m:Text>
+                    </m:Column>
+                    <m:Column >
+                        <m:Text text="Q1"></m:Text>
+                    </m:Column>
+                    <m:Column >
+                        <m:Text text="Q2"></m:Text>
+                    </m:Column>
+                    <m:Column >
+                        <m:Text text="Q3"></m:Text>
+                    </m:Column>
+                    <m:Column >
+                        <m:Text text="Q4"></m:Text>
+                    </m:Column>
                 </m:columns>
                 <m:items>
-                    <m:ColumnListItem>
+                    <m:ColumnListItem type="Active">
                         <m:cells>
                             <m:Text text="{dataModel>name}" />
                             <m:Text text="{dataModel>department}" />
@@ -72,6 +96,15 @@
                             <m:Text text="{dataModel>experience}" />
                             <m:Text text="{dataModel>location}" />
                             <m:Text text="{dataModel>status}" />
+                            <m:Text text="{dataModel>monthlyRating}" />
+                            <m:Text text="{dataModel>projectsCompleted}" />
+                            <m:Text text="{dataModel>tasksCompleted}" />
+                            <m:Text text="{dataModel>attendance}" />
+                            <m:Text text="{dataModel>Q1}" />
+                            <m:Text text="{dataModel>Q2}" />
+                            <m:Text text="{dataModel>Q3}" />
+                            <m:Text text="{dataModel>Q4}" />
+
                         </m:cells>
                     </m:ColumnListItem>
                 </m:items>

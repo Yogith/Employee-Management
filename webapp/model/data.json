@@ -7,7 +7,21 @@
       "position": "Accountant",
       "experience": 5,
       "location": "New York",
-      "status": "Active"
+      "status": "Active",
+      "monthlyRating": 4,
+      "projectsCompleted": 15,
+      "tasksCompleted": 120,
+      "attendance": 92,
+      "Q1": 4,
+      "Q2": 5,
+      "Q3": 3,
+      "Q4": 4,
+      "quarterlyRatings": [
+        { "quarter": "Q1", "rating": 4 },
+        { "quarter": "Q2", "rating": 5 },
+        { "quarter": "Q3", "rating": 3 },
+        { "quarter": "Q4", "rating": 4 }
+      ]
     },
     {
       "name": "Priya Sharma",
@@ -15,7 +29,21 @@
       "position": "HR Manager",
       "experience": 8,
       "location": "London",
-      "status": "On Leave"
+      "status": "On Leave",
+      "monthlyRating": 3,
+      "projectsCompleted": 20,
+      "tasksCompleted": 180,
+      "attendance": 75,
+      "Q1": 3,
+      "Q2": 4,
+      "Q3": 3,
+      "Q4": 4,
+      "quarterlyRatings": [
+        { "quarter": "Q1", "rating": 3 },
+        { "quarter": "Q2", "rating": 4 },
+        { "quarter": "Q3", "rating": 3 },
+        { "quarter": "Q4", "rating": 4 }
+      ]
     },
     {
       "name": "Michael Brown",
@@ -23,7 +51,21 @@
       "position": "Software Engineer",
       "experience": 3,
       "location": "Berlin",
-      "status": "Active"
+      "status": "Active",
+      "monthlyRating": 5,
+      "projectsCompleted": 12,
+      "tasksCompleted": 200,
+      "attendance": 97,
+      "Q1": 5,
+      "Q2": 4,
+      "Q3": 5,
+      "Q4": 5,
+      "quarterlyRatings": [
+        { "quarter": "Q1", "rating": 5 },
+        { "quarter": "Q2", "rating": 4 },
+        { "quarter": "Q3", "rating": 5 },
+        { "quarter": "Q4", "rating": 5 }
+      ]
     },
     {
       "name": "Sophia Davis",
@@ -31,7 +73,21 @@
       "position": "Sales Executive",
       "experience": 6,
       "location": "Tokyo",
-      "status": "Active"
+      "status": "Active",
+      "monthlyRating": 4,
+      "projectsCompleted": 18,
+      "tasksCompleted": 160,
+      "attendance": 89,
+      "Q1": 4,
+      "Q2": 4,
+      "Q3": 5,
+      "Q4": 4,
+      "quarterlyRatings": [
+        { "quarter": "Q1", "rating": 4 },
+        { "quarter": "Q2", "rating": 4 },
+        { "quarter": "Q3", "rating": 5 },
+        { "quarter": "Q4", "rating": 4 }
+      ]
     },
     {
       "name": "Arjun Patel",
@@ -39,7 +95,21 @@
       "position": "Financial Analyst",
       "experience": 4,
       "location": "New York",
-      "status": "On Leave"
+      "status": "On Leave",
+      "monthlyRating": 2,
+      "projectsCompleted": 10,
+      "tasksCompleted": 90,
+      "attendance": 72,
+      "Q1": 2,
+      "Q2": 3,
+      "Q3": 2,
+      "Q4": 3,
+      "quarterlyRatings": [
+        { "quarter": "Q1", "rating": 2 },
+        { "quarter": "Q2", "rating": 3 },
+        { "quarter": "Q3", "rating": 2 },
+        { "quarter": "Q4", "rating": 3 }
+      ]
     },
     {
       "name": "Emily Johnson",
@@ -47,7 +117,21 @@
       "position": "Recruiter",
       "experience": 7,
       "location": "London",
-      "status": "Active"
+      "status": "Active",
+      "monthlyRating": 5,
+      "projectsCompleted": 22,
+      "tasksCompleted": 210,
+      "attendance": 94,
+      "Q1": 5,
+      "Q2": 5,
+      "Q3": 4,
+      "Q4": 5,
+      "quarterlyRatings": [
+        { "quarter": "Q1", "rating": 5 },
+        { "quarter": "Q2", "rating": 5 },
+        { "quarter": "Q3", "rating": 4 },
+        { "quarter": "Q4", "rating": 5 }
+      ]
     },
     {
       "name": "Carlos Martinez",
@@ -55,7 +139,21 @@
       "position": "System Administrator",
       "experience": 2,
       "location": "Berlin",
-      "status": "Active"
+      "status": "Active",
+      "monthlyRating": 3,
+      "projectsCompleted": 8,
+      "tasksCompleted": 95,
+      "attendance": 84,
+      "Q1": 3,
+      "Q2": 3,
+      "Q3": 4,
+      "Q4": 3,
+      "quarterlyRatings": [
+        { "quarter": "Q1", "rating": 3 },
+        { "quarter": "Q2", "rating": 3 },
+        { "quarter": "Q3", "rating": 4 },
+        { "quarter": "Q4", "rating": 3 }
+      ]
     },
     {
       "name": "Aditi Verma",
@@ -63,7 +161,21 @@
       "position": "Sales Coordinator",
       "experience": 4,
       "location": "Tokyo",
-      "status": "Active"
+      "status": "Active",
+      "monthlyRating": 4,
+      "projectsCompleted": 16,
+      "tasksCompleted": 140,
+      "attendance": 88,
+      "Q1": 4,
+      "Q2": 4,
+      "Q3": 4,
+      "Q4": 5,
+      "quarterlyRatings": [
+        { "quarter": "Q1", "rating": 4 },
+        { "quarter": "Q2", "rating": 4 },
+        { "quarter": "Q3", "rating": 4 },
+        { "quarter": "Q4", "rating": 5 }
+      ]
     },
     {
       "name": "David Wilson",
@@ -71,7 +183,21 @@
       "position": "Auditor",
       "experience": 9,
       "location": "New York",
-      "status": "On Leave"
+      "status": "On Leave",
+      "monthlyRating": 2,
+      "projectsCompleted": 7,
+      "tasksCompleted": 70,
+      "attendance": 69,
+      "Q1": 2,
+      "Q2": 2,
+      "Q3": 3,
+      "Q4": 2,
+      "quarterlyRatings": [
+        { "quarter": "Q1", "rating": 2 },
+        { "quarter": "Q2", "rating": 2 },
+        { "quarter": "Q3", "rating": 3 },
+        { "quarter": "Q4", "rating": 2 }
+      ]
     },
     {
       "name": "Meera Krishnan",
@@ -79,7 +205,21 @@
       "position": "HR Assistant",
       "experience": 3,
       "location": "London",
-      "status": "Active"
+      "status": "Active",
+      "monthlyRating": 4,
+      "projectsCompleted": 13,
+      "tasksCompleted": 130,
+      "attendance": 90,
+      "Q1": 4,
+      "Q2": 5,
+      "Q3": 4,
+      "Q4": 4,
+      "quarterlyRatings": [
+        { "quarter": "Q1", "rating": 4 },
+        { "quarter": "Q2", "rating": 5 },
+        { "quarter": "Q3", "rating": 4 },
+        { "quarter": "Q4", "rating": 4 }
+      ]
     },
     {
       "name": "James Anderson",
@@ -87,7 +227,21 @@
       "position": "UI5 Developer",
       "experience": 6,
       "location": "Berlin",
-      "status": "Active"
+      "status": "Active",
+      "monthlyRating": 5,
+      "projectsCompleted": 25,
+      "tasksCompleted": 220,
+      "attendance": 96,
+      "Q1": 5,
+      "Q2": 5,
+      "Q3": 5,
+      "Q4": 4,
+      "quarterlyRatings": [
+        { "quarter": "Q1", "rating": 5 },
+        { "quarter": "Q2", "rating": 5 },
+        { "quarter": "Q3", "rating": 5 },
+        { "quarter": "Q4", "rating": 4 }
+      ]
     },
     {
       "name": "Neha Gupta",
@@ -95,7 +249,21 @@
       "position": "Marketing Specialist",
       "experience": 2,
       "location": "Tokyo",
-      "status": "On Leave"
+      "status": "On Leave",
+      "monthlyRating": 3,
+      "projectsCompleted": 9,
+      "tasksCompleted": 85,
+      "attendance": 74,
+      "Q1": 3,
+      "Q2": 3,
+      "Q3": 2,
+      "Q4": 3,
+      "quarterlyRatings": [
+        { "quarter": "Q1", "rating": 3 },
+        { "quarter": "Q2", "rating": 3 },
+        { "quarter": "Q3", "rating": 2 },
+        { "quarter": "Q4", "rating": 3 }
+      ]
     },
     {
       "name": "Robert King",
@@ -103,7 +271,21 @@
       "position": "Investment Analyst",
       "experience": 10,
       "location": "New York",
-      "status": "Active"
+      "status": "Active",
+      "monthlyRating": 5,
+      "projectsCompleted": 28,
+      "tasksCompleted": 250,
+      "attendance": 98,
+      "Q1": 5,
+      "Q2": 5,
+      "Q3": 5,
+      "Q4": 5,
+      "quarterlyRatings": [
+        { "quarter": "Q1", "rating": 5 },
+        { "quarter": "Q2", "rating": 5 },
+        { "quarter": "Q3", "rating": 5 },
+        { "quarter": "Q4", "rating": 5 }
+      ]
     },
     {
       "name": "Lakshmi Iyer",
@@ -111,7 +293,21 @@
       "position": "Talent Acquisition",
       "experience": 12,
       "location": "London",
-      "status": "Active"
+      "status": "Active",
+      "monthlyRating": 4,
+      "projectsCompleted": 24,
+      "tasksCompleted": 230,
+      "attendance": 93,
+      "Q1": 4,
+      "Q2": 4,
+      "Q3": 5,
+      "Q4": 4,
+      "quarterlyRatings": [
+        { "quarter": "Q1", "rating": 4 },
+        { "quarter": "Q2", "rating": 4 },
+        { "quarter": "Q3", "rating": 5 },
+        { "quarter": "Q4", "rating": 4 }
+      ]
     },
     {
       "name": "William Scott",
@@ -119,7 +315,21 @@
       "position": "Network Engineer",
       "experience": 8,
       "location": "Berlin",
-      "status": "On Leave"
+      "status": "On Leave",
+      "monthlyRating": 3,
+      "projectsCompleted": 14,
+      "tasksCompleted": 160,
+      "attendance": 80,
+      "Q1": 3,
+      "Q2": 3,
+      "Q3": 4,
+      "Q4": 3,
+      "quarterlyRatings": [
+        { "quarter": "Q1", "rating": 3 },
+        { "quarter": "Q2", "rating": 3 },
+        { "quarter": "Q3", "rating": 4 },
+        { "quarter": "Q4", "rating": 3 }
+      ]
     },
     {
       "name": "Ravi Kumar",
@@ -127,7 +337,21 @@
       "position": "Regional Sales Manager",
       "experience": 5,
       "location": "Tokyo",
-      "status": "Active"
+      "status": "Active",
+      "monthlyRating": 4,
+      "projectsCompleted": 19,
+      "tasksCompleted": 170,
+      "attendance": 91,
+      "Q1": 4,
+      "Q2": 5,
+      "Q3": 4,
+      "Q4": 4,
+      "quarterlyRatings": [
+        { "quarter": "Q1", "rating": 4 },
+        { "quarter": "Q2", "rating": 5 },
+        { "quarter": "Q3", "rating": 4 },
+        { "quarter": "Q4", "rating": 4 }
+      ]
     },
     {
       "name": "Olivia Taylor",
@@ -135,7 +359,21 @@
       "position": "Financial Consultant",
       "experience": 3,
       "location": "Tokyo",
-      "status": "Active"
+      "status": "Active",
+      "monthlyRating": 3,
+      "projectsCompleted": 11,
+      "tasksCompleted": 100,
+      "attendance": 87,
+      "Q1": 3,
+      "Q2": 4,
+      "Q3": 3,
+      "Q4": 3,
+      "quarterlyRatings": [
+        { "quarter": "Q1", "rating": 3 },
+        { "quarter": "Q2", "rating": 4 },
+        { "quarter": "Q3", "rating": 3 },
+        { "quarter": "Q4", "rating": 3 }
+      ]
     },
     {
       "name": "Ananya Singh",
@@ -143,7 +381,21 @@
       "position": "HR Specialist",
       "experience": 4,
       "location": "London",
-      "status": "On Leave"
+      "status": "On Leave",
+      "monthlyRating": 2,
+      "projectsCompleted": 8,
+      "tasksCompleted": 75,
+      "attendance": 71,
+      "Q1": 2,
+      "Q2": 3,
+      "Q3": 2,
+      "Q4": 3,
+      "quarterlyRatings": [
+        { "quarter": "Q1", "rating": 2 },
+        { "quarter": "Q2", "rating": 3 },
+        { "quarter": "Q3", "rating": 2 },
+        { "quarter": "Q4", "rating": 3 }
+      ]
     },
     {
       "name": "Daniel Lee",
@@ -151,7 +403,21 @@
       "position": "Backend Developer",
       "experience": 6,
       "location": "Berlin",
-      "status": "Active"
+      "status": "Active",
+      "monthlyRating": 5,
+      "projectsCompleted": 23,
+      "tasksCompleted": 210,
+      "attendance": 95,
+      "Q1": 5,
+      "Q2": 5,
+      "Q3": 4,
+      "Q4": 5,
+      "quarterlyRatings": [
+        { "quarter": "Q1", "rating": 5 },
+        { "quarter": "Q2", "rating": 5 },
+        { "quarter": "Q3", "rating": 4 },
+        { "quarter": "Q4", "rating": 5 }
+      ]
     },
     {
       "name": "Harsh Mehta",
@@ -159,46 +425,34 @@
       "position": "Sales Analyst",
       "experience": 5,
       "location": "Tokyo",
-      "status": "Active"
+      "status": "Active",
+      "monthlyRating": 4,
+      "projectsCompleted": 17,
+      "tasksCompleted": 150,
+      "attendance": 89,
+      "Q1": 4,
+      "Q2": 4,
+      "Q3": 5,
+      "Q4": 4,
+      "quarterlyRatings": [
+        { "quarter": "Q1", "rating": 4 },
+        { "quarter": "Q2", "rating": 4 },
+        { "quarter": "Q3", "rating": 5 },
+        { "quarter": "Q4", "rating": 4 }
+      ]
     }
   ],
-  
   "Departments": [
-    {
-      "id": "IT",
-      "name": "IT"
-    },
-    {
-      "id": "HR",
-      "name": "HR"
-    },
-    {
-      "id": "Finance",
-      "name": "Finance"
-    },
-    {
-      "id": "Sales",
-      "name": "Sales"
-    }
+    { "id": "IT", "name": "IT" },
+    { "id": "HR", "name": "HR" },
+    { "id": "Finance", "name": "Finance" },
+    { "id": "Sales", "name": "Sales" }
   ],
-  "Locations":[
-    {
-      "id":"newyork",
-      "name":"New York"
-    },
-    {
-      "id":"london",
-      "name":"London"
-    },
-    {
-      "id":"berlin",
-      "name":"Berlin"
-    },
-    {
-      "id":"tokyoo",
-      "name":"Tokyo"
-    }
-  ]
+  "Locations": [
+    { "id": "newyork", "name": "New York" },
+    { "id": "london", "name": "London" },
+    { "id": "berlin", "name": "Berlin" },
+    { "id": "tokyoo", "name": "Tokyo" }
+  ],
+  "SelectedEmployee": {}
 }
-
-
