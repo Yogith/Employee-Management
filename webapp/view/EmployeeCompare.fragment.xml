@@ -24,7 +24,7 @@
 
                                 <microchart:HarveyBallMicroChart size="M" total="100" formattedLabel="false" showFractions="true">
                                     <microchart:items>
-                                        <microchart:HarveyBallMicroChartItem fraction="{compareModel>value}" color="{= ${compareModel>value} >= 80 ? 'Good' : ${compareModel>value} >= 60 ? 'Critical' : 'Neutral'}"/>
+                                        <microchart:HarveyBallMicroChartItem fraction="{compareModel>value}" color="{= ${compareModel>value} >= 75 ? 'Good' : ${compareModel>value} >= 60 ? 'Critical' : 'Neutral'}"/>
                                     </microchart:items>
                                 </microchart:HarveyBallMicroChart>
                                 <Text text="{compareModel>name}" textAlign="Center"/>
