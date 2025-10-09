@@ -39,7 +39,6 @@ sap.ui.define([
                 aFilters.push(new Filter({ filters: aDeptFilters, and: false }))
             }
 
-
             let oLoc = this.byId("onLocation");
             let aLocKeys = oLoc.getSelectedKeys();
             if (aLocKeys.length > 0) {
@@ -48,8 +47,6 @@ sap.ui.define([
                 );
                 aFilters.push(new Filter({ filters: aLocFilters, and: false }));
             }
-
-
 
             let oRating = this.byId("ratingrange");
             if (oRating) {
@@ -87,9 +84,6 @@ sap.ui.define([
                     and: false
                 });
             }
-
-
-
             const oList = this.byId("employyedatas");
             const oBinding = oList.getBinding("items");
             oBinding.filter(oFinalFilter ? [oFinalFilter] : []);
@@ -101,6 +95,7 @@ sap.ui.define([
             });
 
         },
+
         onClearPress() {
             this.byId("onDepart").setSelectedKeys([]);
             this.byId("onLocation").setSelectedKeys([]);
@@ -114,6 +109,7 @@ sap.ui.define([
             const oBinding = oList.getBinding("items");
             oBinding.filter([]);
         },
+
         onSelectEmployee: function (oEvent) {
             var oSelectedItem = oEvent.getParameter("listItem");
             var oContext = oSelectedItem.getBindingContext("dataModel");
@@ -129,6 +125,7 @@ sap.ui.define([
 
 
         },
+        
         onSelectionChange: function () {
             const oTable = this.byId("employyedatas");
             const aSelectedItems = oTable.getSelectedItems();
@@ -137,23 +134,15 @@ sap.ui.define([
 
         },
         onComparePress: function () {
-
-
-
             const oTable = this.byId("employyedatas");
             const aSelectedItems = oTable.getSelectedItems();
-
             if (aSelectedItems.length < 2 || aSelectedItems.length > 3) {
                 MessageToast.show("Please select 2 or 3 employees to compare.");
                 return;
             }
-
-
             let aCompareData = [];
             aSelectedItems.forEach((item) => {
                 let oData = item.getBindingContext("dataModel").getObject();
-
-
                 aCompareData.push(
                     { employee: oData.name, metric: "Projects Completed", value: oData.projectsCompleted },
                     { employee: oData.name, metric: "Tasks Completed", value: oData.tasksCompleted },
@@ -177,8 +166,6 @@ sap.ui.define([
             const metrics = Object.values(groupedData);
             const oCompareModel = new sap.ui.model.json.JSONModel({ metrics });
             this.getOwnerComponent().setModel(oCompareModel, "compareModel");
-
-           
             if (!this.compareEmployee) {
                 this.compareEmployee = this.loadFragment({
                     name: "employeesearch.view.EmployeeCompare"
@@ -195,11 +182,9 @@ sap.ui.define([
 
         },
 
-
         onCloseCompare: function () {
             this.oDialog.close();
         },
-
 
         onExportPress: function () {
             const oTable = this.byId("employyedatas");
@@ -209,13 +194,9 @@ sap.ui.define([
                 sap.m.MessageToast.show("Please select at least one employee to export.");
                 return;
             }
-
-
             const aData = aSelectedItems.map(item =>
                 item.getBindingContext("dataModel").getObject()
             );
-
-
             const aCols = [
                 { label: "Name", property: "name" },
                 { label: "Department", property: "department" },
@@ -228,14 +209,11 @@ sap.ui.define([
                 { label: "Tasks Completed", property: "tasksCompleted" },
                 { label: "Attendance (%)", property: "attendance" }
             ];
-
-
             const oSettings = {
                 workbook: { columns: aCols },
                 dataSource: aData,
                 fileName: "Selected_Employees.xlsx"
             };
-
             const oSheet = new Spreadsheet(oSettings);
             oSheet.build()
                 .then(() => {
