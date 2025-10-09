@@ -27,6 +27,36 @@ modules:
     - npm install
     - npm run build:cf
     supported-platforms: []
+- name: employeesearch-destination-content
+  type: com.sap.application.content
+  requires:
+  - name: employeesearch-destination-service
+    parameters:
+      content-target: true
+  - name: employeesearch-repo-host
+    parameters:
+      service-key:
+        name: employeesearch-repo-host-key
+  - name: uaa_employeesearch
+    parameters:
+      service-key:
+        name: uaa_employeesearch-key
+  parameters:
+    content:
+      instance:
+        destinations:
+        - Name: Employee_employeesearch_repo_host
+          ServiceInstanceName: employeesearch-html5-service
+          ServiceKeyName: employeesearch-repo-host-key
+          sap.cloud.service: Employee
+        - Authentication: OAuth2UserTokenExchange
+          Name: Employee_uaa_employeesearch
+          ServiceInstanceName: employeesearch-xsuaa-service
+          ServiceKeyName: uaa_employeesearch-key
+          sap.cloud.service: Employee
+        existing_destinations_policy: ignore
+  build-parameters:
+    no-source: true
 resources:
 - name: employeesearch-repo-host
   type: org.cloudfoundry.managed-service
@@ -38,20 +68,18 @@ resources:
   type: org.cloudfoundry.managed-service
   parameters:
     config:
-      HTML5Runtime_enabled: false
-      init_data:
-        instance:
-          destinations:
-          - Authentication: NoAuthentication
-            Name: ui5
-            ProxyType: Internet
-            Type: HTTP
-            URL: https://ui5.sap.com
-          existing_destinations_policy: update
+      HTML5Runtime_enabled: true
       version: 1.0.0
     service: destination
     service-name: employeesearch-destination-service
     service-plan: lite
+- name: uaa_employeesearch
+  type: org.cloudfoundry.managed-service
+  parameters:
+    path: ./xs-security.json
+    service: xsuaa
+    service-name: employeesearch-xsuaa-service
+    service-plan: application
 parameters:
   deploy_mode: html5-repo
   enable-parallel-deployments: true
