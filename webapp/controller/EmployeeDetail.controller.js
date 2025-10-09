@@ -15,5 +15,14 @@ sap.ui.define([
             var oHCL = this.oView.getParent().getParent();
             oHCL.setLayout(fioriLibrary.LayoutType.MidColumnFullScreen);
         },
+        formatChartColor: function (rating) {
+    if (rating > 3) {
+        return "Good"; 
+    } else if (rating === 3) {
+        return "Critical"; 
+    } else {
+        return "Error"; 
+    }
+}
     });
 });

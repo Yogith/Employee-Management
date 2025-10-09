@@ -1,0 +1,44 @@
+<core:FragmentDefinition xmlns:microchart="sap.suite.ui.microchart"
+    xmlns="sap.m"
+    xmlns:core="sap.ui.core"
+    xmlns:viz="sap.viz.ui5.controls"
+    xmlns:viz.data="sap.viz.ui5.data"
+    xmlns:viz.feeds="sap.viz.ui5.controls.common.feeds">
+
+    <Dialog id="compareDialog" title="Employee Performance Comparison" resizable="true" draggable="true">
+
+        <VBox xmlns="sap.m"
+            xmlns:microchart="sap.suite.ui.microchart" class="sapUiSmallMargin">
+
+            <items>
+
+                <VBox items="{compareModel>/metrics}">
+
+                    <HBox>
+                       
+
+                        <Title text="{compareModel>metric}" level="H5" width="10rem" class="sapUiTinyMarginBottom"/>
+
+                        <HBox items="{compareModel>employees}" class="sapUiSmallMarginEnd">
+                            <VBox>
+
+                                <microchart:HarveyBallMicroChart size="M" total="100" formattedLabel="false" showFractions="true">
+                                    <microchart:items>
+                                        <microchart:HarveyBallMicroChartItem fraction="{compareModel>value}" color="{= ${compareModel>value} >= 80 ? 'Good' : ${compareModel>value} >= 60 ? 'Critical' : 'Neutral'}"/>
+                                    </microchart:items>
+                                </microchart:HarveyBallMicroChart>
+                                <Text text="{compareModel>name}" textAlign="Center"/>
+                            </VBox>
+                        </HBox>
+                    </HBox>
+                </VBox>
+            </items>
+        </VBox>
+
+
+        <endButton>
+            <Button text="Close" press=".onCloseCompare"/>
+        </endButton>
+
+    </Dialog>
+</core:FragmentDefinition>

@@ -1,12 +1,10 @@
-<mvc:View
-    xmlns:mvc="sap.ui.core.mvc"
+<mvc:View xmlns:mvc="sap.ui.core.mvc"
     xmlns="sap.m"
     xmlns:uxap="sap.uxap"
     xmlns:viz="sap.viz.ui5.controls"
     xmlns:viz.data="sap.viz.ui5.data"
     xmlns:viz.feeds="sap.viz.ui5.controls.common.feeds"
-    xmlns:mc="sap.suite.ui.microchart"
-    controllerName="employeesearch.controller.EmployeeDetail">
+    xmlns:mc="sap.suite.ui.microchart" controllerName="employeesearch.controller.EmployeeDetail">
 
     <uxap:ObjectPageLayout>
 
@@ -22,16 +20,16 @@
             </uxap:ObjectPageDynamicHeaderTitle>
         </uxap:headerTitle>
 
-       
+
         <uxap:sections>
 
-           
-            <uxap:ObjectPageSection title="General Information">
+
+            <uxap:ObjectPageSection title="Personal Information">
                 <uxap:subSections>
                     <uxap:ObjectPageSubSection>
                         <HBox>
                             <VBox class="sapUiSmallMargin">
-                                <Title text="General Information" level="H2"/>
+                                <Title text="Personal Information" level="H2"/>
                                 <Text text="Name: {dataModel>/SelectedEmployee/name}"></Text>
                                 <Text text="Department : {dataModel>/SelectedEmployee/department}"/>
                                 <Text text="Position : {dataModel>/SelectedEmployee/position}"/>
@@ -44,7 +42,7 @@
                 </uxap:subSections>
             </uxap:ObjectPageSection>
 
-            
+
             <uxap:ObjectPageSection title="Performance Metrics">
                 <uxap:subSections>
                     <uxap:ObjectPageSubSection>
@@ -73,6 +71,48 @@
                 </uxap:subSections>
             </uxap:ObjectPageSection>
 
+            <uxap:ObjectPageSection title="Quarterly Ratings">
+                <uxap:subSections>
+                    <uxap:ObjectPageSubSection>
+                        <VBox class="sapUiSmallMargin">
+                            <Title text="Quarterly Ratings" level="H3"/>
+                            <viz:VizFrame id="idQuarterlyChart" vizType="column" height="300px" width="100%">
+                                <viz:dataset>
+                                    <viz.data:FlattenedDataset data="{dataModel>/SelectedEmployee/quarterlyRatings}">
+                                        <viz.data:dimensions>
+                                            <viz.data:DimensionDefinition name="Quarter" value="{quarter}"/>
+                                        </viz.data:dimensions>
+                                        <viz.data:measures>
+                                            <viz.data:MeasureDefinition name="Rating" value="{rating}"/>
+                                        </viz.data:measures>
+                                    </viz.data:FlattenedDataset>
+                                </viz:dataset>
+                                <viz:feeds>
+                                    <viz.feeds:FeedItem uid="categoryAxis" type="Dimension" values="Quarter"/>
+                                    <viz.feeds:FeedItem uid="valueAxis" type="Measure" values="Rating"/>
+                                </viz:feeds>
+                            </viz:VizFrame>
+                            <Title text="Q1: {dataModel>/SelectedEmployee/Q1}"/>
+                            <Title text="Q2: {dataModel>/SelectedEmployee/Q2}"/>
+                            <Title text="Q3: {dataModel>/SelectedEmployee/Q3}"/>
+                            <Title text="Q4: {dataModel>/SelectedEmployee/Q4}"/>
+                        </VBox>
+                    </uxap:ObjectPageSubSection>
+                </uxap:subSections>
+            </uxap:ObjectPageSection>
+            <uxap:ObjectPageSection title="Performance Trend Indicatior">
+                <uxap:subSections>
+                    <uxap:ObjectPageSubSection >
+                        <mc:ComparisonMicroChart scale="Rating" size="L" class="sapUiSmallMargin" >
+
+                            <mc:data>
+                                <mc:ComparisonMicroChartData  title="Monthly Rating" value="{dataModel>/SelectedEmployee/monthlyRating}" color="{path: 'dataModel>/SelectedEmployee/monthlyRating', formatter: '.formatChartColor'}"/>
+                            </mc:data>
+
+                        </mc:ComparisonMicroChart>
+                    </uxap:ObjectPageSubSection>
+                </uxap:subSections>
+            </uxap:ObjectPageSection>
         </uxap:sections>
     </uxap:ObjectPageLayout>
 </mvc:View>
